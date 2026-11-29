@@ -12,6 +12,6 @@ rhelVersion: rhel9
 version: v4-21
 releasePlan: gating
 freightName: cnv-fbc-v4-21-20261128-111719-000
-freightID: gating-tests.01m8gzghs9kegd5qzn28925m43.dc8ae47
+freightID: gating-tests.01m8kewq0btzx5wnx315fbjm9w.dc8ae47
 prNumber: null
 firstRelease: false
