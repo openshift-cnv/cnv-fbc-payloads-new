@@ -1,1 +1,17 @@
-#
+index_image: registry-proxy.engineering.redhat.com/rh-osbs/iib:1257773
+snapshot_id: cnv-fbc-v5-1-20261129-091202-000
+from_index: registry-proxy.engineering.redhat.com/rh-osbs/iib-pub-pending:v5.1
+fbc_fragment: quay.io/redhat-user-workloads/cnv-fbc-tenant/v51-cnv-fbc@sha256:334540eade36bc3eb41a4e8e24f2167a174509b4d3db412d65c5a17aee8e46ae
+channel: nightly
+hco_bundle_registry_by_sha: registry.redhat.io/container-native-virtualization/hco-bundle-registry-rhel9@sha256:f872351e6f18fd88687275525ed3469a6577a92dce86fbe821eb62a9dbaadd1b
+hco_bundle_registry_by_tag: registry.redhat.io/container-native-virtualization/hco-bundle-registry-rhel9:v5.1.0.rhel9-57
+hco_bundle_version: v5.1.0.rhel9-57
+hco_bundle_url: quay.io/openshift-virtualization/konflux-builds/v5-1/hco-bundle-registry-rhel9:v5.1.0.rhel9-57
+minorVersion: v5.1.0.rhel9
+rhelVersion: rhel9
+version: v5-1
+releasePlan: prod
+freightName: cnv-fbc-v5-1-20261129-091202-000
+freightID: nightly-prod.01m8p6ngd1ewr2w16nk90rdznp.87e95b3
+prNumber: null
+firstRelease: true
