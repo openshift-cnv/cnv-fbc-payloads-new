@@ -1,7 +1,7 @@
-index_image: registry-proxy.engineering.redhat.com/rh-osbs/iib:1258061
-snapshot_id: cnv-fbc-v5-0-20261130-113927-000
+index_image: registry-proxy.engineering.redhat.com/rh-osbs/iib:1258761
+snapshot_id: cnv-fbc-v5-0-20261201-083156-000
 from_index: registry-proxy.engineering.redhat.com/rh-osbs/iib-pub-pending:v5.0
-fbc_fragment: quay.io/redhat-user-workloads/cnv-fbc-tenant/v50-cnv-fbc@sha256:7f1cf5d8d2361ff12422f4c760bcf35f47061d8bf64ada47d1c0584e8502bec0
+fbc_fragment: quay.io/redhat-user-workloads/cnv-fbc-tenant/v50-cnv-fbc@sha256:0da23dc28a2420a508c4de267af7dd6b2cf070b8f3ca8a8593aebd0afe36ac3e
 channel: candidate
 hco_bundle_registry_by_sha: registry.redhat.io/container-native-virtualization/hco-bundle-registry-rhel9@sha256:cb2e52e4bbea5f1480a7db1e3e9f7d6ee73f3c913554329cf407ea68f62f1024
 hco_bundle_registry_by_tag: registry.redhat.io/container-native-virtualization/hco-bundle-registry-rhel9:v5.0.1.rhel9-25
@@ -11,7 +11,7 @@ minorVersion: v5.0.1.rhel9
 rhelVersion: rhel9
 version: v5-0
 releasePlan: gating
-freightName: cnv-fbc-v5-0-20261130-113927-000
-freightID: gating-tests.01m8p5jqyjg8vdr018ytymve49.1f70f0e
+freightName: cnv-fbc-v5-0-20261201-083156-000
+freightID: gating-tests.01m8rht7g98ht6fbc3q30bez69.4ad1a7d
 prNumber: null
 firstRelease: false
