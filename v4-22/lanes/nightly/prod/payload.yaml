@@ -1,7 +1,7 @@
-index_image: registry-proxy.engineering.redhat.com/rh-osbs/iib:1258783
-snapshot_id: cnv-fbc-v4-22-20261201-092255-000
+index_image: registry-proxy.engineering.redhat.com/rh-osbs/iib:1258804
+snapshot_id: cnv-fbc-v4-22-20261201-100717-000
 from_index: registry-proxy.engineering.redhat.com/rh-osbs/iib-pub-pending:v4.22
-fbc_fragment: quay.io/redhat-user-workloads/cnv-fbc-tenant/v422-cnv-fbc@sha256:737824773e43885f9a95c55ed81b1df050f5dc9a10eb0185ec8db5386f0e4203
+fbc_fragment: quay.io/redhat-user-workloads/cnv-fbc-tenant/v422-cnv-fbc@sha256:dae7aefb1fa3471c0ebd628e3b69b2dd40961fd7b62987404e73403287162b96
 channel: nightly
 hco_bundle_registry_by_sha: registry.redhat.io/container-native-virtualization/hco-bundle-registry-rhel9@sha256:6757a6a3693e5c83a29252ae511676a980841b250a5ad6597f60571765f3ee66
 hco_bundle_registry_by_tag: registry.redhat.io/container-native-virtualization/hco-bundle-registry-rhel9:v4.22.18.rhel9-26
@@ -11,7 +11,7 @@ minorVersion: v4.22.18.rhel9
 rhelVersion: rhel9
 version: v4-22
 releasePlan: prod
-freightName: cnv-fbc-v4-22-20261201-092255-000
-freightID: nightly-prod.01m8rma37276nchdwb4fzkce93.f864bd4
+freightName: cnv-fbc-v4-22-20261201-100717-000
+freightID: nightly-prod.01m8rncepz4xycs64kaa4y01p5.3902dd7
 prNumber: null
 firstRelease: false
