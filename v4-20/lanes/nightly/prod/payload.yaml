@@ -12,6 +12,6 @@ rhelVersion: rhel9
 version: v4-20
 releasePlan: prod
 freightName: cnv-fbc-v4-20-20261202-091907-000
-freightID: nightly-prod.01m8v39cf08m3pkhx62t74kwm2.6a4e7ab
+freightID: nightly-prod.01m8v9gjw4qsng5gwreq2wcktp.6a4e7ab
 prNumber: null
 firstRelease: false
