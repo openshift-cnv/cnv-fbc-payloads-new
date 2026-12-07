@@ -12,6 +12,6 @@ rhelVersion: rhel9
 version: v4-99
 releasePlan: smoke
 freightName: cnv-fbc-v4-22-20261129-103301-000
-freightID: dev-preview-smoke.01m8ns31pme6v6tf2z6s325pkz.89c474a
+freightID: dev-preview-smoke.01m97y7gsy36378nxcvfwh4d7n.89c474a
 prNumber: null
 firstRelease: true
