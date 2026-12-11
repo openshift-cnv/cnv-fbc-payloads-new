@@ -1,8 +1,8 @@
-bundle: v5.1.0.rhel9-68
+bundle: v5.1.0.rhel9-69
 channel: nightly
-freightName: cnv-fbc-v5-1-20261210-091332-000
-payloadCommit: 3a9c1461ab8cd882367d2839bc890162eb2cf6b4
-prowJobUrl: https://prow.ci.openshift.org/view/gs/test-platform-results-public/logs/periodic-ci-openshift-cnv-cnv-ci-master-cnv-odf-ocp5.1-konflux-smoke/2130965911488696320
-prowJobYaml: https://prow.ci.openshift.org/prowjob?prowjob=f254723a-72a0-49c1-b6f2-08b7b0f97d62
+freightName: cnv-fbc-v5-1-20261211-095808-000
+payloadCommit: f3183799c7f82239e06d359489658f6ebed4407e
+prowJobUrl: https://prow.ci.openshift.org/view/gs/test-platform-results-public/logs/periodic-ci-openshift-cnv-cnv-ci-master-cnv-odf-ocp5.1-konflux-smoke/2131334459511803904
+prowJobYaml: https://prow.ci.openshift.org/prowjob?prowjob=35c29ab8-bf5a-448a-8a8c-2e9174d60178
 smokeResults: success
-snapshotID: cnv-fbc-v5-1-20261210-091332-000
+snapshotID: cnv-fbc-v5-1-20261211-095808-000
