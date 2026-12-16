@@ -12,6 +12,6 @@ rhelVersion: rhel9
 version: v4-22
 releasePlan: release-candidate
 freightName: cnv-fbc-v4-22-20261201-141138-000
-freightID: candidate-release.01m8s4d572ex2s1zyg2r1s09xm.052ed17
+freightID: candidate-release.01m9yy539gryf5yd5d5thw1syw.052ed17
 prNumber: null
 firstRelease: false
