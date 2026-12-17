@@ -1,19 +1,20 @@
-index_image: registry-proxy.engineering.redhat.com/rh-osbs/iib:1112986
-snapshot_id: cnv-fbc-v4-17-20260306-141756-000
+index_image: registry-proxy.engineering.redhat.com/rh-osbs/iib:1272559
+snapshot_id: cnv-fbc-v4-17-20261217-132230-000
 from_index: registry-proxy.engineering.redhat.com/rh-osbs/iib-pub-pending:v4.17
-fbc_fragment: quay.io/redhat-user-workloads/cnv-fbc-tenant/cnv-fbc-v4-17/v417-cnv-fbc@sha256:5b708bfedccefa1d1d8cf1978b4f6d51f5d70dbe6a8c9e846c87c33c1442a98f
+fbc_fragment: quay.io/redhat-user-workloads/cnv-fbc-tenant/cnv-fbc-v4-17/v417-cnv-fbc@sha256:f5019b2fa5eddba9f8e53a40f430af99b7ac122afa3dda1f67e22726a732393d
 channel: stable
-hco_bundle_registry_by_sha: registry.redhat.io/container-native-virtualization/hco-bundle-registry-rhel9@sha256:64e6934bfeb85d7008bdeca19c61652bd0dc227669ef0f27440fee2893ff6f33
-hco_bundle_registry_by_tag: registry.redhat.io/container-native-virtualization/hco-bundle-registry-rhel9:v4.17.43.rhel9-25
-hco_bundle_version: v4.17.43.rhel9-25
-hco_bundle_url: quay.io/openshift-virtualization/konflux-builds/v4-17/hco-bundle-registry-rhel9:v4.17.43.rhel9-25
-minorVersion: v4.17.43.rhel9
+hco_bundle_registry_by_sha: registry.redhat.io/container-native-virtualization/hco-bundle-registry-rhel9@sha256:22cc50a0c9206317974c3c62944dd9cb3a82384e6a64b9d2856c0561e63e61b4
+hco_bundle_registry_by_tag: registry.redhat.io/container-native-virtualization/hco-bundle-registry-rhel9:v4.17.59.rhel9-40
+hco_bundle_version: v4.17.59.rhel9-40
+hco_bundle_url: quay.io/openshift-virtualization/konflux-builds/v4-17/hco-bundle-registry-rhel9:v4.17.59.rhel9-40
+minorVersion: v4.17.59.rhel9
 rhelVersion: rhel9
 version: v4-17
 releasePlan: prod
-freightName: cnv-fbc-v4-17-20260306-141756-000
-freightID: stable-prod.01kkxkmm8khmtjkh1ak04mcq8e.415b653
+freightName: cnv-fbc-v4-17-20261217-132230-000
+freightID: stable-prod.01ma2w0f3bgfmxbcpnr8gygv72.2862cb8
 prNumber: null
 firstRelease: false
 checkListEpic:
-  URL: CNV-81337
+  URL: VMER-3037
+triggered_user: thason@redhat.com
