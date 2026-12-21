@@ -15,3 +15,6 @@ freightName: cnv-fbc-v5-0-20261217-084509-000
 freightID: null
 prNumber: null
 firstRelease: false
+checkListEpic:
+  URL: CNV-104188
+triggered_user: pparasur@redhat.com
