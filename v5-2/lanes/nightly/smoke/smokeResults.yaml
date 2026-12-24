@@ -1,0 +1,8 @@
+bundle: v5.2.0.rhel9-69
+channel: nightly
+freightName: cnv-fbc-v5-2-20261211-112511-000
+payloadCommit: d5330a43e5ffa01e490f936ce89ef9e60a5b053e
+prowJobUrl: https://prow.ci.openshift.org/view/gs/test-platform-results-public/logs/periodic-ci-openshift-release-main-cnv-nightly-5.2-deploy-azure-kubevirt-ovn/2136087638111686656
+prowJobYaml: https://prow.ci.openshift.org/prowjob?prowjob=855fed63-4657-4395-ac54-94e68cf969a9
+smokeResults: success
+snapshotID: cnv-fbc-v5-2-20261211-112511-000
