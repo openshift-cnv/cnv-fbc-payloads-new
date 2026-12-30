@@ -1,0 +1,8 @@
+bundle: v5.99.0.rhel10-3
+channel: dev-preview
+freightName: cnv-fbc-v5-0-20261223-185304-000
+payloadCommit: 3de2b97220e793931cbbde94dcc3f42595d0e2c0
+prowJobUrl: https://prow.ci.openshift.org/view/gs/test-platform-results-public/logs/periodic-ci-openshift-cnv-cnv-ci-master-cnv-dev-preview-konflux-smoke/2138262179650998272
+prowJobYaml: https://prow.ci.openshift.org/prowjob?prowjob=fa11bf30-dc12-4df1-8c74-60d20d63d0d2
+smokeResults: failure
+snapshotID: cnv-fbc-v5-0-20261223-185304-000
